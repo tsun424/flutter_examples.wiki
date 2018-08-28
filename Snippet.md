@@ -1,4 +1,4 @@
-## Avoid body resize when keypad popup
+## Avoid body resize when keyboard popup
 ```
 Scaffold(
     resizeToAvoidBottomPadding: false,
